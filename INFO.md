@@ -1,6 +1,6 @@
 # Aqua Fiesta Theme
 
-[![Build Status](https://www.travis-ci.org/PurelyNicole/aqua-fiesta-theme.svg?branch=master)](https://www.travis-ci.org/PurelyNicole/aqua-fiesta-theme)
+[![Lint](https://github.com/home-assistant-community-themes/aqua-fiesta/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/aqua-fiesta/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 
 
